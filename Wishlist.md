@@ -4,7 +4,7 @@
 
 | Parameter        | Description        |
 |------------------|--------------------|
-| efficiency       | [file](detectors/LUX/LUX_eff.dat)|
+| efficiency       | [file](detectors/LUX/LUX_efficiency.dat)|
 
 #### Per-run parameters
 
