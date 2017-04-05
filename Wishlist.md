@@ -20,15 +20,6 @@
 
 #### Wishlist of Experiments
 
-Xenon1t
-
-LUX
-LZ
-PANDA-X
-CDMSII
-SuperCDMS
-COGENT
-CRESST
-PICO
+Xenon1t, LUX, LZ, PANDA-X, CDMSII, SuperCDMS, COGENT, CRESST, PICO
 
 //Comment: how should we differentiate current/past vs future experiments?
