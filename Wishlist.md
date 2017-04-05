@@ -16,3 +16,18 @@
 | MT               | Exposure, after fiducialization tonne * years |
 | N<sub>obs</sub>  | Number of observed events |
 
+//Comment: we might need to abandon the idea of having separate detector and per-run sections, since things like background and threshold tend to also change for each run... 
+
+#### Wishlist of Experiments
+
+Xenon1t
+LUX
+LZ
+PANDA-X
+CDMSII
+SuperCDMS
+COGENT
+CRESST
+PICO
+
+//Comment: how should we differentiate current/past vs future experiments?
