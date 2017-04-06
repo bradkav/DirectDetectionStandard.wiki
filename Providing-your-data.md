@@ -1,4 +1,9 @@
-This page should let experimentalists know how they can provide their data (maybe we can give them push priviledges)
+This page should let experimentalists know how they can provide their data (maybe we can give them push privileges)
 
-### Best practices for provided data
+### Best practices for contributed data
 This section should lay out the format for provided data - putting into words the format of the example LUX folder, once we are happy with the format.
+
+Things that should be included:
+- documentation
+- references to papers where appropriate
+- maybe a sample exclusion limit can be provided for comparison
