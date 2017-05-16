@@ -1,3 +1,3 @@
-* [[Home]]
+* [[Overview]]
 * [[Providing your data]]
 * [[Wishlist]]
