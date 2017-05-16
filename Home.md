@@ -12,7 +12,7 @@ The associated data (and tools for using it) could then be stored in the main [[
 
 At the moment, we are aiming to agree on some standards for what data could be provided by the experiments and in what format. The current "wish-list" for which parameters we would like to see provided by experiments is shown [[here|Wishlist]].
 
-If you would like to get involved, you can make suggestions and take part in discussion on the [[Issues|https://github.com/bradkav/DirectDetectionStandard/issues]] page.
+If you would like to get involved, you can make suggestions and take part in discussion on the [[Issues|https://github.com/bradkav/DirectDetectionStandard/issues]] page. If you would like to contribute code to the main repo (e.g. for reading in the data files in different languages), please submit a pull request.
 
 ***
 
