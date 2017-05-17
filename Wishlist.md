@@ -2,13 +2,13 @@
 
 | Parameter        | Description                            | Preferred units |
 |------------------|----------------------------------------|-----------------|
-| E<sub>ROI</sub>  | Region of interest for nuclear recoils | keV |
+| E<sub>min</sub>  | Lower limit on region of interest for nuclear recoils | keV |
+| E<sub>max</sub>  | Upper limit on region of interest for nuclear recoils | keV |
 | NR efficiency    | Efficiency to nuclear recoils after cuts | - |
 | B(E<sub>R</sub>) | Background as a function of energy, after any discrimination | DRU |
 | R(E<sub>R</sub>) | Energy resolution as a function of energy | keV |
 | A<sub>i</sub>    | List of isotopes and their fractional abundances | - |
 
-//Comment: how should we accommodate uncertainty in the parameters? perhaps they should be optional..
 
 #### Per-run parameters
 
