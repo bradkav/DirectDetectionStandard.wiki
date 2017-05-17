@@ -2,6 +2,6 @@ This page should give details of how to use the data, including the code for rea
 
 ### Tools
 
-The tools for reading in the data files are provided in a number of languages: *currently only placeholders*
+The tools for reading in the data files are provided in a number of languages *[under development]*:
 * C - [[guide|Tools in C]], [code](../blob/master/sample_code/C)
 * python - [[guide|Tools in python]], [code](../blob/master/sample_code/python)
